@@ -13,24 +13,24 @@ This milestone will cover the appearance and user experience of the application.
 
 4. Deploy a basic web app on Digital Ocean.
 
-5 Create Home page that allows users to register or login.  A map is displayed on this page with pinpoints and data.
+5. Create Home page that allows users to register or login.  A map is displayed on this page with pinpoints and data.
 
-6 Create Signup page and allow it to update database with new users information.
+6. Create Signup page and allow it to update database with new users information.
 
-7 Create Login page and allow it validate users existence through database.
+7. Create Login page and allow it validate users existence through database.
 
-8 Users that are not logged in are prevented from updating database.  These users are only allowed to view populated map with previous pinpoints and data.  
+8. Users that are not logged in are prevented from updating database.  These users are only allowed to view populated map with previous pinpoints and data.  
 
-9 Allow logged in users to drop pins on map and retrieve latitude/longitude data from pin location.
+9. Allow logged in users to drop pins on map and retrieve latitude/longitude data from pin location.
 
-10 Create popup after pin is dropped that allows users to enter name, date-time, fish, size, bait, and image.  Update database with this data.
+10. Create popup after pin is dropped that allows users to enter name, date-time, fish, size, bait, and image.  Update database with this data.
 
-11 Pinpoints on map should be clickable.  The data previously updated should be viewable.   
+11. Pinpoints on map should be clickable.  The data previously updated should be viewable.   
 
-12 Database populates the map with pinpoints of the locations along with the data that the users entered.  
+12. Database populates the map with pinpoints of the locations along with the data that the users entered.  
 
-13 Create a clone of the production environment. This can be done through an actual android phone or using an Eclipse/Android Studio’s Virtual Device.
+13. Create a clone of the production environment. This can be done through an actual android phone or using an Eclipse/Android Studio’s Virtual Device.
 
-14 Testing - Functional, Integration, Unit
+14. Testing - Functional, Integration, Unit
 
-15 Fix bugs and/or improve functionality based on the test results. 
+15. Fix bugs and/or improve functionality based on the test results. 
