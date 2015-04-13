@@ -4,14 +4,14 @@ A crowd-sourcing fishing network that gives users information about a potential 
 
 ### Milestones
 
-1 Create repository on GitHub to keep track of the work and make it easier to collaborate with each other.
+1. Create repository on GitHub to keep track of the work and make it easier to collaborate with each other.
 
-2  Create mockup of website using Pencil Project
+2.  Create mockup of website using Pencil Project
 
-3 Creating a simple and interactive UI/UX
+3. Creating a simple and interactive UI/UX
 This milestone will cover the appearance and user experience of the application. The user must be able to swiftly interact with the application. All design will be tailored to instruct the user on how the application works.
 
-4 Deploy a basic web app on Digital Ocean.
+4. Deploy a basic web app on Digital Ocean.
 
 5 Create Home page that allows users to register or login.  A map is displayed on this page with pinpoints and data.
 
