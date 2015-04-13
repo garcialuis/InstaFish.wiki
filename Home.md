@@ -35,10 +35,11 @@ This milestone will cover the appearance and user experience of the application.
 
 15. Fix bugs and/or improve functionality based on the test results. 
 
-### Tutorials
-1. [http://www.w3schools.com/googleapi/default.asp](Google Maps Home)
-2. [http://www.w3schools.com/googleapi/google_maps_overlays.asp](Maps Overlays)
-3. [http://www.w3schools.com/googleapi/google_maps_events.asp](Maps Events)
-4. [http://www.w3schools.com/googleapi/google_maps_controls.asp](Maps Controls)
-5. [http://www.w3schools.com/googleapi/google_maps_types.asp](Maps Types)
-6. [http://www.w3schools.com/googleapi/google_maps_ref.asp](Maps References)
+### Google Maps Tutorials
+1. [Maps Home](http://www.w3schools.com/googleapi/default.asp)
+2. [Maps Basics](http://www.w3schools.com/googleapi/google_maps_basic.asp)
+3. [Maps Overlays](http://www.w3schools.com/googleapi/google_maps_overlays.asp)
+4. [Maps Events](http://www.w3schools.com/googleapi/google_maps_events.asp)
+5. [Maps Controls](http://www.w3schools.com/googleapi/google_maps_controls.asp)
+6. [Maps Types](http://www.w3schools.com/googleapi/google_maps_controls.asp)
+7. [Maps References](http://www.w3schools.com/googleapi/google_maps_ref.asp)
