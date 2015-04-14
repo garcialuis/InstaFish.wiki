@@ -43,3 +43,5 @@ This milestone will cover the appearance and user experience of the application.
 5. [Maps Controls](http://www.w3schools.com/googleapi/google_maps_controls.asp)
 6. [Maps Types](http://www.w3schools.com/googleapi/google_maps_controls.asp)
 7. [Maps References](http://www.w3schools.com/googleapi/google_maps_ref.asp)
+
+#Hosting
