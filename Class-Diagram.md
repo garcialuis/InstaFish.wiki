@@ -1,1 +1,1 @@
-![InstaFish class diagram](http://imgur.com/4LCuuhC)
+![Instafish Class Diagram](http://i.imgur.com/4LCuuhC.png)
