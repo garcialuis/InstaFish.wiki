@@ -1,0 +1,1 @@
+![InstaFish class diagram](http://imgur.com/4LCuuhC)
