@@ -1,1 +1,2 @@
-Placeholder
+#Hosting
+Instafish is powered by Digital Ocean. The reasoning behind this is that it was really simple to quickly setup a LAMP stack along with phpMyAdmin on their servers. Plus, they only charge $5/month to keep the server up and the Github student pack offers $100 credit to get started.
