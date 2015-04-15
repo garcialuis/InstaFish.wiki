@@ -44,5 +44,3 @@ This milestone will cover the appearance and user experience of the application.
 6. [Maps Types](http://www.w3schools.com/googleapi/google_maps_controls.asp)
 7. [Maps References](http://www.w3schools.com/googleapi/google_maps_ref.asp)
 
-#Hosting
-Instafish is powered by Digital Ocean. The reasoning behind this is that it was really simple to quickly setup a LAMP stack on their servers. Plus, they only charge $5/month to keep the server up. 
