@@ -1,0 +1,2 @@
+#MySQL
+Our Digital Ocean instance comes preloaded with MySQL. Since it's a time-tested and reliable database that our team is all comfortable interacting with, we chose MySQL to develop the schema of our applications. 
