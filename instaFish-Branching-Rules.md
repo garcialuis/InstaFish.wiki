@@ -1,1 +1,1 @@
-![Branching rules for instaFish](https://drive.google.com/file/d/0B92h-PwCkCVBczQ4Uk5yZ2RlZ28/view?usp=sharing)instaFish branching rules
+instaFish branching rules
