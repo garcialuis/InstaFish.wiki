@@ -1,1 +1,1 @@
-![first page](http://imgur.com/N3AFbIX)instaFish branching rules
+<a href="http://imgur.com/N3AFbIX"><img src="http://i.imgur.com/N3AFbIX.jpg" title="source: imgur.com" /></a>
