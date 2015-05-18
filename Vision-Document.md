@@ -4,14 +4,18 @@
 Background: A​crowd­sourcing fishing network that gives users information about a potential fishing ground. Users are able to zoom in on a location that is accessible for the public aggregated with their fishing catch.
 
 Objective (Procedure): 
+    
     ● Users go to the website and login. The map then displays the most recent and hottest fishing spots.
+    
     ● Users can create a profile on the site. Once logged in, user can drop a new pin with a new catch displaying     
       time, date, and picture.
+    
     ● Users can download the mobile app to utilize the website functionality in a different platform.
 
 Process Model:
 ­ Agile
 
+###Milestones
 Milestone 0: C​reate r​epository on GitHub​to keep track of the work and make it easier to collaborate with each other.
 
 Milestone 1: C​reate mockup of website using Pencil Project
