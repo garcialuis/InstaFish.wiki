@@ -3,6 +3,9 @@
 #Pivotal Tracker [https://www.pivotaltracker.com/n/projects/1283270](https://www.pivotaltracker.com/n/projects/1283270)
 
 # Automated Build Process
+![php and maven](http://www.php-maven.org/images/logo2.png)
+
+We attempted to integrate php Maven since most of the team had already become familiar with Maven for Java as an automated build tool. Unfortunately we were not able to get it up and running. We're not sure if one the issues came from the servers that Maven would hit when running the .xml file. A quick visit to the server in question returned a 500 error. 
 
 #CI
 
