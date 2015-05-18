@@ -2,7 +2,9 @@
 ###Project Name: I​nstaFish
 ###Members: D​avid Garcia, Luis Garcia, Rivka Garcia and Daniel Diaz
 
-###Background: A​ crowd­ sourcing fishing network that gives users information about a potential fishing ground. Users are able to zoom in on a location that is accessible for the public aggregated with their fishing catch.
+###Background: 
+          A​ crowd­ sourcing fishing network that gives users information about a potential fishing ground. Users are 
+          able to zoom in on a location that is accessible for the public aggregated with their fishing catch.
 
 ###Objective (Procedure): 
     
